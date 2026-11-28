@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Sitemap: https://quantabytepk.github.io/sitemap.xml
+Sitemap: https://quantabytepk.github.io/rdk-x5-imx708/sitemap.xml
+Sitemap: https://quantabytepk.github.io/rdk-x5-wifi-watchdog/sitemap.xml
+Sitemap: https://quantabytepk.github.io/rdk-x5-inmp441/sitemap.xml
+Sitemap: https://quantabytepk.github.io/rdk-x5-ds3231/sitemap.xml
+Sitemap: https://quantabytepk.github.io/rdk-x5-ble-peripheral/sitemap.xml
